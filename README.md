@@ -13,16 +13,8 @@ This is a backend for Arma Reforger written in GO and using a SQLite database.
 
 ## Change API address
 
-You can set an ip address API other than localhost in the [client configuration file](Tools/Client/ClientConfig.json) and in [server configuration file](Tools/Server/ServerConfig.json)
+The fix reads the API address from `ArmaClientFix.txt`, which must be placed next to the fix. The file contains only the URL:
 ```
-{
-	"Master":{
-		"URL": "http://127.0.0.1:6122" # Change this
-	},
-	"Server":{
-		"EnableProxy": false,
-		"ProxyAddr": "127.0.0.1:8888",
-		"VisibleInLicense": false
-	}
-}
+http://127.0.0.1:6122
 ```
+Change this URL in the [client configuration file](Tools/Client/ArmaClientFix.txt) and in the [server configuration file](Tools/Server/ArmaClientFix.txt) if the API runs on a different address.
